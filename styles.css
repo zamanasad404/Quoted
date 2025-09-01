@@ -1,0 +1,76 @@
+
+:root{
+  --bg:#0f0f10;
+  --surface:#151517;
+  --text:#f5f7fa;
+  --muted:#a3a7ae;
+  --brand:#ffd166;
+  --accent:#7c3aed;
+  --ok:#10b981;
+  --danger:#ef4444;
+  --shadow: 0 6px 20px rgba(0,0,0,.35);
+  --radius: 16px;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  background: radial-gradient(1200px 800px at 10% -10%, #1d1d22 20%, var(--bg) 60%) fixed;
+  color:var(--text);
+  -webkit-tap-highlight-color: transparent;
+}
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{left:8px;top:8px;width:auto;height:auto;padding:.5rem 1rem;background:#000;color:#fff;border-radius:8px;z-index:10000}
+.container{max-width:960px;margin:0 auto;padding:16px}
+.header{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:12px; padding:12px 16px; background:linear-gradient(180deg, rgba(255,209,102,.08), transparent);
+  position:sticky; top:0; backdrop-filter: blur(6px); z-index:50;
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800; letter-spacing:.5px}
+.brand-logo{
+  width:36px;height:36px;border-radius:10px;background:conic-gradient(from 30deg, var(--brand), #ffffff11 90%, var(--brand));
+  mask: radial-gradient(circle at 50% 50%, #000 66%, transparent 67%) exclude, linear-gradient(#000,#000);
+  box-shadow: inset 0 1px 8px #000, var(--shadow);
+}
+.brand-name{font-family:Cinzel, serif; font-size:1.1rem}
+.kbd{border:1px solid #ffffff22;border-bottom-width:2px;border-radius:8px;padding:.15rem .4rem; font-size:.85rem;color:var(--muted)}
+.actions{display:flex; gap:8px; align-items:center}
+.btn{
+  border:1px solid #ffffff22; background:#1a1b1e; color:var(--text);
+  padding:.6rem .9rem; border-radius:12px; cursor:pointer; transition: transform .08s ease, background .2s ease, border-color .2s ease;
+}
+.btn:hover{border-color:#ffffff44}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:linear-gradient(180deg,#ffd166,#eab308); color:#131313; border-color:#000; font-weight:800}
+.btn.ghost{background:transparent}
+.btn.link{background:transparent;border:none;padding:.3rem .4rem;color:var(--brand);text-decoration:underline;cursor:pointer}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap}
+.card{
+  background: linear-gradient(160deg, #16181b, #121214);
+  border: 1px solid #ffffff10; box-shadow: var(--shadow); border-radius: var(--radius);
+  padding: 16px;
+}
+.quote-card{display:grid; gap:12px; padding:20px; text-align:center;
+  background: radial-gradient(600px 400px at 50% 0%, #ffffff10 0%, transparent 60%), linear-gradient(180deg,#16181b,#111214 60%);
+}
+.quote-text{font-size:1.6rem; line-height:1.3; letter-spacing:.2px; font-weight:800;}
+.quote-author{color:var(--muted); font-size:1rem}
+.grid{display:grid; gap:12px}
+@media (min-width:860px){ .grid-cols-2{grid-template-columns:1.2fr .8fr} }
+.section-title{font-weight:800; letter-spacing:.3px;opacity:.9; margin:8px 0}
+.list{display:grid; gap:8px}
+.list-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #ffffff12;border-radius:12px;background:#131417;}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:.25rem .5rem;border-radius:999px;background:#ffffff10;border:1px solid #ffffff18;color:#e7e7ea;font-weight:600}
+.small{font-size:.85rem;color:var(--muted)}
+.skeleton{position:relative;overflow:hidden;background:#1b1b20;border-radius:12px;min-height:88px}
+.skeleton::after{content:""; position:absolute; inset:0; background: linear-gradient(90deg, transparent, #ffffff0a, transparent); transform: translateX(-100%); animation: shimmer 1.6s infinite;}
+@keyframes shimmer{100%{transform: translateX(100%)}}
+.footer{padding:40px 16px;color:#a0a3aa;text-align:center}
+.toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);display:flex; gap:10px; align-items:center; background:#0f1115; border:1px solid #ffffff22;padding:10px 12px; border-radius:12px; box-shadow: var(--shadow); z-index:1000;}
+.a2hs-banner{position:fixed; inset:0; display:grid; place-items:center; background:#00000088; z-index:1001;}
+.a2hs-card{width:min(92vw,420px); background:#121316; border:1px solid #ffffff1a; padding:16px; border-radius:16px; box-shadow: var(--shadow);}
+.hidden{display:none !important}
+.ads-placeholder{display:grid; place-items:center; height:100px; border:1px dashed #ffffff30; border-radius:12px; color:#b8bac1; font-size:.9rem;}
+@media (prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important} }

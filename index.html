@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Quoted — Daily motivation you can keep, share, and print</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Quoted is a lightweight PWA for daily quotes. Save, share, and print your favourites on mugs and T-shirts. Works offline." />
+    <meta name="theme-color" content="#111111" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="canonical" href="https://example.com/" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <link rel="icon" href="/icons/icon-192.png" sizes="192x192" />
+    <link rel="preload" href="/src/assets/quotes.json" as="fetch" crossorigin="anonymous" />
+    <link rel="stylesheet" href="/styles.css" />
+    <meta http-equiv="Permissions-Policy" content="interest-cohort=()">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <a class="skip-link" href="#app">Skip to content</a>
+    <div id="root" role="application" aria-label="Quoted app shell">
+      <noscript>This app needs JavaScript enabled.</noscript>
+    </div>
+
+    <div id="a2hs-banner" class="a2hs-banner" hidden aria-live="polite">
+      <div class="a2hs-card" role="dialog" aria-labelledby="a2hs-title" aria-modal="true">
+        <h2 id="a2hs-title">Install Quoted</h2>
+        <p>Get the best experience: install to your home screen.</p>
+        <div class="a2hs-actions">
+          <button id="a2hs-install" class="btn primary">Install</button>
+          <button id="a2hs-dismiss" class="btn">Not now</button>
+        </div>
+        <p class="ios-tip" hidden>On iPhone/iPad: tap <span aria-label="Share">▵</span> then “Add to Home Screen”.</p>
+      </div>
+    </div>
+
+    <div id="update-toast" class="toast" hidden aria-live="polite">
+      <span>New version available.</span>
+      <button id="refresh-btn" class="btn link">Refresh</button>
+      <button id="dismiss-update" class="btn link">Later</button>
+    </div>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

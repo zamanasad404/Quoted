@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Quoted — Offline</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#0f0f10;color:#f6f7fb;display:grid;place-items:center;min-height:100vh}
+    .card{max-width:520px;background:#15161a;border:1px solid #ffffff22;border-radius:16px;padding:20px;text-align:center}
+    .muted{color:#a3a7ae}
+    .btn{margin-top:10px;background:#ffd166;border:none;color:#111;padding:.6rem .9rem;border-radius:10px;font-weight:800;cursor:pointer}
+  </style>
+</head>
+<body>
+  <main class="card" aria-labelledby="off-title">
+    <h1 id="off-title">You’re offline</h1>
+    <p class="muted">No internet? No problem. Saved quotes and the designer still work in the app.</p>
+    <button class="btn" onclick="location.reload()">Try again</button>
+  </main>
+</body>
+</html>
